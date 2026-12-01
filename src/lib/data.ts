@@ -14,13 +14,13 @@ export const experiences: ExperienceProps[] = [
   },
   {
     company: "Intel",
-    title: "Software Engineer Intern",
+    title: "Offensive Security Research Intern",
     date: "May — Aug 2024",
     companyUrl: "https://www.intel.com",
   },
   {
     company: "Intel",
-    title: "Machine Learning Engineer Intern",
+    title: "Research Intern",
     date: "May — Aug 2023",
     companyUrl: "https://www.intel.com",
   },
