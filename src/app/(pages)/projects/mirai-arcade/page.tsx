@@ -10,7 +10,7 @@ export default function MiraiArcade() {
       <div className="flex justify-between items-center">
         <Link
           href="/"
-          className="group text-sm text-muted hover:text-secondary transition-colors duration-100"
+          className="group nav-link"
         >
           <span className="mr-1">&larr;</span>
           <span className="underline decoration-transparent group-hover:decoration-current transition-colors duration-150">
@@ -31,17 +31,17 @@ export default function MiraiArcade() {
             />
             &apos;s Inventory Management System
           </h1>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             An event-driven system that centralizes inventory tracking, handles
             restock planning, and sends real-time alerts.
           </p>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             Instead of reacting to stockouts after they happen, the system
             forecasts demand ahead of time so staff can restock before it
             becomes a problem. With every inventory change, forecasts improve,
             ensuring accurate predictions and actionable suggestions.
           </p>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             Finalist at the UCF Senior Design showcase. I was the product
             manager for our four-person team and responsible for the entire
             design of the backend.
@@ -71,12 +71,12 @@ export default function MiraiArcade() {
               className="w-full h-auto block"
             />
           </div>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             <Link
               href="https://www.miraiarcade.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[15px] font-medium text-secondary hover:text-foreground/93 transition-colors tracking-tight relative after:absolute after:bottom-0.5 after:left-0 after:h-px after:w-full after:bg-foreground/93 after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-300"
+              className="text-link"
             >
               Mirai Arcade
             </Link>{" "}
@@ -84,7 +84,7 @@ export default function MiraiArcade() {
             store operates over 80 claw machines where customers can win prizes
             like plushies, blind boxes, figurines, and trading cards.
           </p>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             What makes their inventory management particularly challenging is
             the scale: they track over 1,200 unique products across 11 different
             storage location types{" "}
@@ -95,7 +95,7 @@ export default function MiraiArcade() {
             daily and products sourced from multiple international suppliers,
             keeping accurate stock information is critical.
           </p>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             Employees used an internal tool accessible on phones and computers
             to make inventory updates, but their previous system wasn&apos;t
             designed to handle this complexity.
@@ -115,13 +115,13 @@ export default function MiraiArcade() {
               />
             </div>
           </div>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             At the foundation, we chose{" "}
             <Link
               href="https://supabase.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[15px] font-medium text-secondary hover:text-foreground/93 transition-colors tracking-tight relative after:absolute after:bottom-0.5 after:left-0 after:h-px after:w-full after:bg-foreground/93 after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-300"
+              className="text-link"
             >
               Supabase
             </Link>{" "}
@@ -130,26 +130,26 @@ export default function MiraiArcade() {
             along with built-in authentication and file storage for product
             images.
           </p>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             The core backend service is built with{" "}
             <Link
               href="https://spring.io/projects/spring-boot"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[15px] font-medium text-secondary hover:text-foreground/93 transition-colors tracking-tight relative after:absolute after:bottom-0.5 after:left-0 after:h-px after:w-full after:bg-foreground/93 after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-300"
+              className="text-link"
             >
               Spring Boot
             </Link>{" "}
             in Java, chosen for its mature security stack and strong support for
             building RESTful APIs and microservices.
           </p>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             What makes this architecture event-driven is{" "}
             <Link
               href="https://kafka.apache.org"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[15px] font-medium text-secondary hover:text-foreground/93 transition-colors tracking-tight relative after:absolute after:bottom-0.5 after:left-0 after:h-px after:w-full after:bg-foreground/93 after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-300"
+              className="text-link"
             >
               Kafka
             </Link>{" "}
@@ -161,7 +161,7 @@ export default function MiraiArcade() {
               href="https://docs.slack.dev"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[15px] font-medium text-secondary hover:text-foreground/93 transition-colors tracking-tight relative after:absolute after:bottom-0.5 after:left-0 after:h-px after:w-full after:bg-foreground/93 after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-300"
+              className="text-link"
             >
               Slack
             </Link>
@@ -182,14 +182,14 @@ export default function MiraiArcade() {
               />
             </div>
           </div>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             The Forecasting Service consumes inventory events from Kafka,
             validates and batches them, then feeds them into the forecasting
             engine. The engine loads historical sales data from Supabase,
             analyzes demand trends, and calculates reorder quantities. Forecasts
             are upserted back into the database and surfaced on the dashboard.
           </p>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             When stock drops below a threshold, the action layer triggers the
             Messaging Service, which sends restock alerts to staff through
             Slack.
@@ -198,16 +198,16 @@ export default function MiraiArcade() {
 
         <div className="space-y-4">
           <h2 className="section-title">Results</h2>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             We set out to rebuild the old system due to deep-rooted performance
             issues and scalability limitations. The new system responds 10x
             faster and reduced monthly costs by 45%.
           </p>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             With constant feedback from the Mirai team, we tailored the tool to
             how they actually operate:
           </p>
-          <ul className="space-y-2 text-[15px] font-medium text-muted tracking-tight list-disc list-inside">
+          <ul className="space-y-2 body-text list-disc list-inside">
             <li>
               Tasks became faster, intuitive, and less error-prone for general
               employees

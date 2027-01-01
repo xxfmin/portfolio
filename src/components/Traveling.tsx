@@ -21,7 +21,7 @@ export function Traveling() {
             />
             <div className="absolute inset-0 bg-black bg-opacity-40 rounded-lg opacity-0 group-hover:opacity-67 transition-opacity duration-300" />
             <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-              <span className="text-white font-semibold text-sm">
+              <span className="card-label">
                 Kyoto, Japan
               </span>
             </div>
@@ -37,7 +37,7 @@ export function Traveling() {
             />
             <div className="absolute inset-0 bg-black bg-opacity-40 rounded-lg opacity-0 group-hover:opacity-67 transition-opacity duration-300" />
             <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-              <span className="text-white font-semibold text-sm">
+              <span className="card-label">
                 Kyoto, Japan
               </span>
             </div>
@@ -55,7 +55,7 @@ export function Traveling() {
             />
             <div className="absolute inset-0 bg-black bg-opacity-40 rounded-lg opacity-0 group-hover:opacity-67 transition-opacity duration-300" />
             <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-              <span className="text-white font-semibold text-sm">
+              <span className="card-label">
                 Paris, France
               </span>
             </div>
@@ -71,7 +71,7 @@ export function Traveling() {
             />
             <div className="absolute inset-0 bg-black bg-opacity-40 rounded-lg opacity-0 group-hover:opacity-67 transition-opacity duration-300" />
             <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-              <span className="text-white font-semibold text-sm">
+              <span className="card-label">
                 London, England
               </span>
             </div>
@@ -88,7 +88,7 @@ export function Traveling() {
             />
             <div className="absolute inset-0 bg-black bg-opacity-40 rounded-lg opacity-0 group-hover:opacity-67 transition-opacity duration-300" />
             <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-              <span className="text-white font-semibold text-sm">
+              <span className="card-label">
                 Barcelona, Spain
               </span>
             </div>
@@ -106,7 +106,7 @@ export function Traveling() {
             />
             <div className="absolute inset-0 bg-black bg-opacity-40 rounded-lg opacity-0 group-hover:opacity-67 transition-opacity duration-300" />
             <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-              <span className="text-white font-semibold text-sm">
+              <span className="card-label">
                 Seoul, South Korea
               </span>
             </div>
@@ -122,7 +122,7 @@ export function Traveling() {
             />
             <div className="absolute inset-0 bg-black bg-opacity-40 rounded-lg opacity-0 group-hover:opacity-67 transition-opacity duration-300" />
             <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-              <span className="text-white font-semibold text-sm">
+              <span className="card-label">
                 Rome, Italy
               </span>
             </div>
@@ -140,7 +140,7 @@ export function Traveling() {
             />
             <div className="absolute inset-0 bg-black bg-opacity-40 rounded-lg opacity-0 group-hover:opacity-67 transition-opacity duration-300" />
             <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-              <span className="text-white font-semibold text-sm text-center">
+              <span className="card-label text-center">
                 Zion National Park, USA
               </span>
             </div>
@@ -157,7 +157,7 @@ export function Traveling() {
             />
             <div className="absolute inset-0 bg-black bg-opacity-40 rounded-lg opacity-0 group-hover:opacity-67 transition-opacity duration-300" />
             <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-              <span className="text-white font-semibold text-sm text-center">
+              <span className="card-label text-center">
                 Yosemite National Park, USA
               </span>
             </div>
@@ -173,7 +173,7 @@ export function Traveling() {
             />
             <div className="absolute inset-0 bg-black bg-opacity-40 rounded-lg opacity-0 group-hover:opacity-67 transition-opacity duration-300" />
             <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-              <span className="text-white font-semibold text-sm">
+              <span className="card-label">
                 Isla Mujeres, Mexico
               </span>
             </div>
@@ -191,7 +191,7 @@ export function Traveling() {
             />
             <div className="absolute inset-0 bg-black bg-opacity-40 rounded-lg opacity-0 group-hover:opacity-67 transition-opacity duration-300" />
             <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-              <span className="text-white font-semibold text-sm">
+              <span className="card-label">
                 Los Angeles, USA
               </span>
             </div>
@@ -207,7 +207,7 @@ export function Traveling() {
             />
             <div className="absolute inset-0 bg-black bg-opacity-40 rounded-lg opacity-0 group-hover:opacity-67 transition-opacity duration-300" />
             <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-              <span className="text-white font-semibold text-sm">
+              <span className="card-label">
                 Colorado, USA
               </span>
             </div>

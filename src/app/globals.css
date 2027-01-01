@@ -17,6 +17,8 @@
   --font-korean: var(--font-gaegu);
   --font-manrope: var(--font-manrope);
 
+  --text-body: 15px;
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-secondary: var(--secondary);
@@ -35,11 +37,25 @@
   .section-title {
     @apply text-xs font-mono tracking-widest text-muted font-medium uppercase text-balance;
   }
-}
 
-@layer utilities {
-  .text-15px {
-    font-size: 15px;
+  .heading {
+    @apply text-xl font-semibold text-foreground;
+  }
+
+  .body-text {
+    @apply text-body font-medium text-muted tracking-tight;
+  }
+
+  .text-link {
+    @apply text-body font-medium text-secondary hover:text-foreground/93 transition-colors tracking-tight relative after:absolute after:bottom-0.5 after:left-0 after:h-px after:w-full after:bg-foreground/93 after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-300;
+  }
+
+  .nav-link {
+    @apply text-sm text-muted hover:text-secondary transition-colors duration-100;
+  }
+
+  .card-label {
+    @apply text-white font-semibold text-sm;
   }
 }
 

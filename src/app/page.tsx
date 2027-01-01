@@ -16,7 +16,7 @@ export default function Home() {
       </div>
 
       <div className="space-y-5">
-        <p className="text-[15px] font-medium text-muted tracking-tight text-pretty">
+        <p className="body-text text-pretty">
           Hi, I&apos;m Felipe
           <Image
             src="/icons/waving.webp"
@@ -29,7 +29,7 @@ export default function Home() {
           Minecraft mods and jailbreaking my phone during my childhood. I loved
           pushing past defaults and exploring what could be improved.
         </p>
-        <p className="text-[15px] font-medium text-muted tracking-tight text-pretty">
+        <p className="body-text text-pretty">
           I&apos;m driven by curiosity and a love for creating thoughtful,
           useful things. I&apos;ve pursued that across internships, academic
           research, hackathons, and personal projects.

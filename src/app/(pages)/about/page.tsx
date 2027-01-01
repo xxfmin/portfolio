@@ -1,6 +1,5 @@
 import React from "react";
 import { StaggeredContainer } from "@/components/ui/StaggeredContainer";
-import Image from "next/image";
 import Link from "next/link";
 import { Interests } from "@/components/Interests";
 import { Traveling } from "@/components/Traveling";
@@ -11,7 +10,7 @@ export default function About() {
     <StaggeredContainer className="space-y-10">
       <Link
         href="/"
-        className="group text-sm text-muted hover:text-secondary transition-colors duration-100"
+        className="group nav-link"
       >
         <span className="mr-1">←</span>
         <span className="underline decoration-transparent group-hover:decoration-current transition-colors duration-150">

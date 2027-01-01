@@ -9,7 +9,7 @@ export default function DeltaPalette() {
       <div className="flex justify-between items-center">
         <Link
           href="/"
-          className="group text-sm text-muted hover:text-secondary transition-colors duration-100"
+          className="group nav-link"
         >
           <span className="mr-1">←</span>
           <span className="underline decoration-transparent group-hover:decoration-current transition-colors duration-150">
@@ -20,7 +20,7 @@ export default function DeltaPalette() {
           href="https://github.com/xxfmin/delta-palette"
           target="_blank"
           rel="noopener noreferrer"
-          className="group text-sm text-muted hover:text-secondary transition-colors duration-100 flex items-center gap-1"
+          className="group nav-link flex items-center gap-1"
         >
           <span className="underline decoration-transparent group-hover:decoration-current transition-colors duration-150">
             Source
@@ -31,17 +31,17 @@ export default function DeltaPalette() {
 
       <div className="space-y-16 sm:space-y-20 text-secondary">
         <div className="space-y-4">
-          <h1 className="text-xl font-semibold text-foreground">
+          <h1 className="heading">
             Delta Palette
           </h1>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             A colorblind-focused accessibility tool that generates clearer, more
             inclusive color palettes by leveraging the perceptual uniformity of{" "}
             <Link
               href="https://bottosson.github.io/posts/oklab/"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[15px] font-medium text-secondary hover:text-foreground/93 transition-colors tracking-tight relative after:absolute after:bottom-0.5 after:left-0 after:h-px after:w-full after:bg-foreground/93 after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-300"
+              className="text-link"
             >
               Oklab
             </Link>{" "}
@@ -50,7 +50,7 @@ export default function DeltaPalette() {
               href="https://www.mathworks.com/matlabcentral/fileexchange/70215-maximally-distinct-color-generator"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[15px] font-medium text-secondary hover:text-foreground/93 transition-colors tracking-tight relative after:absolute after:bottom-0.5 after:left-0 after:h-px after:w-full after:bg-foreground/93 after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-300"
+              className="text-link"
             >
               distance-maximization
             </Link>
@@ -71,13 +71,13 @@ export default function DeltaPalette() {
 
         <div className="space-y-4">
           <h2 className="section-title">The Idea</h2>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             My mom has{" "}
             <Link
               href="https://www.color-blindness.com/deuteranopia-red-green-color-blindness/"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[15px] font-medium text-secondary hover:text-foreground/93 transition-colors tracking-tight relative after:absolute after:bottom-0.5 after:left-0 after:h-px after:w-full after:bg-foreground/93 after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-300"
+              className="text-link"
             >
               deuteranopia
             </Link>{" "}
@@ -112,7 +112,7 @@ export default function DeltaPalette() {
               <p className="text-center text-sm">How she sees it</p>
             </div>
           </div>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             <span className="text-foreground">Then I realized:</span> if I could
             generate palettes optimized for both normal vision and deuteranopia,
             I could try to make maps more usable.
@@ -121,11 +121,11 @@ export default function DeltaPalette() {
 
         <div className="space-y-4">
           <h2 className="section-title">The Science</h2>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             When I set out to built this generator, I knew I had to figure out 3
             things:
           </p>
-          <ol className="list-decimal list-inside space-y-1 text-[15px] font-medium text-muted tracking-tight">
+          <ol className="list-decimal list-inside space-y-1 body-text">
             <li>A color space where numbers match perception</li>
             <li>A simulation of color vision deficiency (CVD)</li>
             <li>An optimization that keeps colors &quot;far apart&quot;</li>
@@ -133,7 +133,7 @@ export default function DeltaPalette() {
 
           <div className="space-y-2 mt-8">
             <p className="text-secondary text-sm">Why Oklab?</p>
-            <p className="text-[15px] font-medium text-muted tracking-tight">
+            <p className="body-text">
               Oklab is a perceptual color space designed so that equal numerical
               moves correspond to equal perceived shifts in hue, chroma, or
               lightness. In sRGB, two colors with the same coordinate difference
@@ -148,14 +148,14 @@ export default function DeltaPalette() {
             <p className="text-secondary text-sm">
               Simulating Color Vision Deficiency (CVD)
             </p>
-            <p className="text-[15px] font-medium text-muted tracking-tight">
+            <p className="body-text">
               I recreated deuteranopia, and other forms of color-blindness by
               pairing{" "}
               <Link
                 href="https://culorijs.org"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[15px] font-medium text-secondary hover:text-foreground/93 transition-colors tracking-tight relative after:absolute after:bottom-0.5 after:left-0 after:h-px after:w-full after:bg-foreground/93 after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-300"
+                className="text-link"
               >
                 Culori
               </Link>
@@ -164,7 +164,7 @@ export default function DeltaPalette() {
                 href="https://github.com/skratchdot/color-blind"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[15px] font-medium text-secondary hover:text-foreground/93 transition-colors tracking-tight relative after:absolute after:bottom-0.5 after:left-0 after:h-px after:w-full after:bg-foreground/93 after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-300"
+                className="text-link"
               >
                 color-blind
               </Link>{" "}
@@ -175,7 +175,7 @@ export default function DeltaPalette() {
 
           <div className="space-y-2 mt-8">
             <p className="text-secondary text-sm">Maximin Optimization</p>
-            <p className="text-[15px] font-medium text-muted tracking-tight">
+            <p className="body-text">
               Instead of simply spreading colors evenly, I pose a
               &quot;maximin&quot; problem: pick n points in Oklab such that the
               smallest pairwise distance, checked under both true-color and
@@ -188,12 +188,12 @@ export default function DeltaPalette() {
 
         <div className="space-y-4">
           <h2 className="section-title">Results</h2>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             The objective was to test whether a Delta Palette-generated color
             set improves route separability for users with deuteranopia compared
             with the standard NYC subway colors.
           </p>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             Here&apos;s how the map looks after applying a 12-color palette
             generated by my code:
           </p>
@@ -223,7 +223,7 @@ export default function DeltaPalette() {
               <p className="text-center text-sm">How she sees it</p>
             </div>
           </div>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             In the simulated view, red/green trunk lines previously merged into
             a single olive tone. The new palette separates them into distinct
             steel-blue and dusty-green.
@@ -248,7 +248,7 @@ export default function DeltaPalette() {
 
         <div className="space-y-4">
           <h2 className="section-title">Final Thoughts</h2>
-          <p className="text-[15px] font-medium text-muted tracking-tight">
+          <p className="body-text">
             My primary motivation was improving transit-map legibility for users
             with deuteranopia. But the generator can be applied to other
             contexts where color separability is important. By ensuring each hue
@@ -258,7 +258,7 @@ export default function DeltaPalette() {
           <p className="text-secondary text-sm mt-6">
             Other Potential Applications:
           </p>
-          <ul className="list-disc list-inside space-y-2 text-[15px] font-medium text-muted tracking-tight">
+          <ul className="list-disc list-inside space-y-2 body-text">
             <li>
               <span className="text-secondary">Educational Materials:</span>{" "}
               Diagrams, instructional posters, or textbooks often use colored
