@@ -69,7 +69,7 @@ export default function UCFSpots() {
                 src="/projects/ucf-spots/home.webp"
                 alt="ucfSpots"
                 width={800}
-                height={600}
+                height={450}
                 className="w-full h-auto block"
               />
             </div>

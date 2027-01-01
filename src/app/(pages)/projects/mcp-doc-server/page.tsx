@@ -70,6 +70,8 @@ export default function MCPDocServer() {
               <video
                 src="/projects/mcp-doc-server/indexing.mp4"
                 poster="/projects/mcp-doc-server/indexing-poster.jpg"
+                width={1280}
+                height={730}
                 controls
                 playsInline
                 preload="none"
@@ -108,6 +110,8 @@ export default function MCPDocServer() {
               <video
                 src="/projects/mcp-doc-server/semantic-search.mp4"
                 poster="/projects/mcp-doc-server/semantic-search-poster.jpg"
+                width={1280}
+                height={730}
                 controls
                 playsInline
                 preload="none"

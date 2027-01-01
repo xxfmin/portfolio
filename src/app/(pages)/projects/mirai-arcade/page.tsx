@@ -26,7 +26,7 @@ export default function MiraiArcade() {
               src="/icons/mirai.webp"
               alt="Mirai Arcade"
               width={80}
-              height={40}
+              height={42}
               className="relative inline-block h-8 w-auto invert pr-0.5"
             />
             &apos;s Inventory Management System
@@ -51,6 +51,8 @@ export default function MiraiArcade() {
               <video
                 src="/projects/mirai/demo.mp4"
                 poster="/projects/mirai/demo-poster.jpg"
+                width={1280}
+                height={720}
                 controls
                 playsInline
                 preload="none"
@@ -110,7 +112,7 @@ export default function MiraiArcade() {
                 src="/projects/mirai/overall-system-design-diagram.webp"
                 alt="Overall system design diagram"
                 width={1200}
-                height={800}
+                height={685}
                 className="w-full h-auto block"
               />
             </div>
@@ -177,7 +179,7 @@ export default function MiraiArcade() {
                 src="/projects/mirai/forecasting-service-diagram.webp"
                 alt="Forecasting service architecture diagram"
                 width={1200}
-                height={800}
+                height={1169}
                 className="w-full h-auto block"
               />
             </div>

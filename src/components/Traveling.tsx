@@ -65,7 +65,7 @@ export function Traveling() {
               src="/pics/england.jpg"
               alt="England"
               width={600}
-              height={800}
+              height={747}
               sizes="(max-width: 672px) 33vw, 215px"
               className="w-full h-auto object-contain"
             />

@@ -92,6 +92,8 @@ export default function Sous() {
               <video
                 src="/projects/sous/fridge-agent.mp4"
                 poster="/projects/sous/fridge-agent-poster.jpg"
+                width={1280}
+                height={620}
                 controls
                 playsInline
                 preload="none"
@@ -115,6 +117,8 @@ export default function Sous() {
               <video
                 src="/projects/sous/recipe-agent.mp4"
                 poster="/projects/sous/recipe-agent-poster.jpg"
+                width={1280}
+                height={624}
                 controls
                 playsInline
                 preload="none"
@@ -137,6 +141,8 @@ export default function Sous() {
               <video
                 src="/projects/sous/qa-agent.mp4"
                 poster="/projects/sous/qa-agent-poster.jpg"
+                width={1280}
+                height={624}
                 controls
                 playsInline
                 preload="none"
@@ -199,6 +205,8 @@ export default function Sous() {
               <video
                 src="/projects/sous/dashboard.mp4"
                 poster="/projects/sous/dashboard-poster.jpg"
+                width={1280}
+                height={624}
                 controls
                 playsInline
                 preload="none"
