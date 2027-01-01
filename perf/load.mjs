@@ -1,5 +1,4 @@
-import { launch } from "./lib.mjs";
-// Lighthouse mobile profile, applied (not simulated): 4x CPU, 562.5 ms RTT, 1.47 Mbps down.
+// Lighthouse mobile profile, applied (not simulated). The server shapes the network, this file throttles the CPU.
 export const MOBILE = { viewport: { width: 412, height: 823 }, deviceScaleFactor: 1.75, isMobile: true, hasTouch: true };
 const observe = () => {
   const m = (window.__m = { lcp: null, cls: 0, fcp: 0, long: [], sess: 0, first: 0, last: 0 });
@@ -9,7 +8,7 @@ const observe = () => {
   on("longtask", (e) => m.long.push([e.startTime, e.duration]));
   on("layout-shift", (e) => { if (e.hadRecentInput) return; if (m.sess && e.startTime - m.last < 1000 && e.startTime - m.first < 5000) m.sess += e.value; else { m.sess = e.value; m.first = e.startTime; } m.last = e.startTime; m.cls = Math.max(m.cls, m.sess); });
 };
-export async function loadOnce(browser, url, { cpu = 4, net = true, desktop = false } = {}) {
+export async function loadOnce(browser, url, { cpu = 4, desktop = false } = {}) {
   const ctx = await browser.newContext(desktop ? { viewport: { width: 1440, height: 900 } } : MOBILE);
   try {
     const page = await ctx.newPage(), cdp = await ctx.newCDPSession(page);
@@ -22,7 +21,6 @@ export async function loadOnce(browser, url, { cpu = 4, net = true, desktop = fa
     const done = () => { inflight--; quiet = Date.now(); };
     cdp.on("Network.loadingFailed", done);
     cdp.on("Network.loadingFinished", (e) => { done(); const t = byId.get(e.requestId)?.type ?? "Other"; bytes[t] = (bytes[t] ?? 0) + e.encodedDataLength; });
-    if (net) await cdp.send("Network.emulateNetworkConditions", { offline: false, latency: 562.5, downloadThroughput: 1474560 / 8, uploadThroughput: 675000 / 8 });
     await cdp.send("Emulation.setCPUThrottlingRate", { rate: cpu });
     await page.goto(url, { waitUntil: "load" });
     const end = Date.now() + 15000;

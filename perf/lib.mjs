@@ -17,11 +17,32 @@ const spki = crypto.createHash("sha256").update(new crypto.X509Certificate(cert)
 export const CHROME_ARGS = [`--ignore-certificate-errors-spki-list=${spki}`];
 export const launch = (opts = {}) => chromium.launch({ executablePath: CHROME, args: ["--headless=new", ...CHROME_ARGS], ...opts });
 
+// Link shaper for one connection: fixed latency per request, shared bandwidth, strict RFC 9218 urgency order
+// (round-robin for incremental responses). Vercel's edge delivers CSS and fonts before async scripts this way.
+export const SLOW_4G = { latencyMs: 562.5, bytesPerSec: 1474560 / 8 };
+function shaper({ latencyMs, bytesPerSec, fair }) {
+  const q = []; let timer, last, credit = 0, turn = 0;
+  const tick = () => {
+    const now = performance.now(); credit = Math.min(credit + ((now - last) / 1000) * bytesPerSec, 16384); last = now;
+    while (credit > 0 && q.length) {
+      const top = Math.min(...q.map((e) => e.u)), same = q.filter((e) => e.u === top), e = same.find((x) => !x.inc) ?? same[turn++ % same.length];
+      const n = Math.min(1400, e.body.length - e.at, Math.ceil(credit)); e.res.write(e.body.subarray(e.at, e.at + n)); e.at += n; credit -= n;
+      if (e.at >= e.body.length || e.res.destroyed) { e.res.end(); q.splice(q.indexOf(e), 1); }
+    }
+    if (!q.length) { clearInterval(timer); timer = undefined; }
+  };
+  return (req, res, hit) => setTimeout(() => {
+    res.writeHead(hit.status, hit.h); if (!hit.body.length) return res.end();
+    const p = req.headers.priority ?? ""; q.push({ res, body: hit.body, at: 0, u: fair ? 0 : +(p.match(/u=(\d)/)?.[1] ?? 3), inc: fair || /\bi\b/.test(p) });
+    if (!timer) { last = performance.now(); credit = 0; timer = setInterval(tick, 2); }
+  }, latencyMs);
+}
+
 // next start behind an in-memory h2 + brotli front, like the production CDN.
-export async function serve(dir, port, { delayJsMs = 0, spinMs = 0 } = {}) {
+export async function serve(dir, port, { spinMs = 0, link } = {}) {
   const up = port + 1000;
   const child = spawn("node", ["node_modules/next/dist/bin/next", "start", "-p", String(up)], { cwd: dir, stdio: "ignore" });
-  const cache = new Map();
+  const cache = new Map(), shapers = new WeakMap(); let shaping = link;
   const errors = [];
   const origin = (url, headers) => new Promise((ok, no) => {
     http.get({ port: up, path: url, headers }, (r) => {
@@ -45,11 +66,11 @@ export async function serve(dir, port, { delayJsMs = 0, spinMs = 0 } = {}) {
       h["content-length"] = body.length;
       hit = { status: r.status, h, body }; cache.set(id, hit);
     }
-    if (delayJsMs && /\.(js|css)(\?|$)/.test(req.url)) await new Promise((r) => setTimeout(r, delayJsMs));
-    res.writeHead(hit.status, hit.h); res.end(hit.body);
+    if (!shaping) { res.writeHead(hit.status, hit.h); return res.end(hit.body); }
+    const sess = req.stream.session; if (!shapers.has(sess)) shapers.set(sess, shaper(shaping)); shapers.get(sess)(req, res, hit);
   });
   await new Promise((r) => server.listen(port, r));
-  return { origin: `https://localhost:${port}`, errors, stop: () => { server.close(); child.kill(); } };
+  return { origin: `https://localhost:${port}`, errors, shape: (l) => { shaping = l; }, stop: () => { server.close(); child.kill(); } };
 }
 export const median = (a) => { const s = [...a].sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
 // Two-sided Mann-Whitney U, normal approximation with tie correction.
