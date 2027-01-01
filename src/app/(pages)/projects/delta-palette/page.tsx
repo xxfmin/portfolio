@@ -60,6 +60,8 @@ export default function DeltaPalette() {
             <div className="relative overflow-hidden rounded-xl">
               <Image
                 src="/projects/delta-palette/deltapalette-home.webp"
+                loading="eager"
+                fetchPriority="high"
                 alt="Delta Palette"
                 width={800}
                 height={390}
