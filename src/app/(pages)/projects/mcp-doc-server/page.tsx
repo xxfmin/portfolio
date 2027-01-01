@@ -1,8 +1,11 @@
+import { preload } from "react-dom";
 import { StaggeredContainer } from "@/components/ui/StaggeredContainer";
 import Link from "next/link";
 import { Link as LinkIcon } from "lucide-react";
 
 export default function MCPDocServer() {
+  preload("/projects/mcp-doc-server/indexing-poster.jpg", { as: "image", fetchPriority: "high" });
+
   return (
     <StaggeredContainer className="space-y-8">
       <div className="flex justify-between items-center">

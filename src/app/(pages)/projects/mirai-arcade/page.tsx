@@ -1,3 +1,4 @@
+import { preload } from "react-dom";
 import { StaggeredContainer } from "@/components/ui/StaggeredContainer";
 
 import Link from "next/link";
@@ -5,6 +6,8 @@ import { Link as LinkIcon } from "lucide-react";
 import Image from "next/image";
 
 export default function MiraiArcade() {
+  preload("/projects/mirai/demo-poster.jpg", { as: "image", fetchPriority: "high" });
+
   return (
     <StaggeredContainer className="space-y-8">
       <div className="flex justify-between items-center">
