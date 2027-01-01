@@ -1,0 +1,356 @@
+{
+ "commit": "1e465e6",
+ "date": "2027-01-01",
+ "machine": "Apple M5, 10 cores, AC power",
+ "field": {
+  "speedInsights": {
+   "available": false,
+   "reason": "Vercel API returned 402: Speed Insights Plus required. The Hobby plan also limits metric queries to 7 days."
+  },
+  "webAnalytics30d": {
+   "since": "2026-12-03",
+   "pageviews": {
+    "/": {
+     "desktop": 22,
+     "mobile": 10
+    },
+    "/about": {
+     "desktop": 8,
+     "mobile": 3
+    },
+    "/projects/sous": {
+     "desktop": 4
+    },
+    "/projects/mirai-arcade": {
+     "desktop": 3,
+     "mobile": 1
+    },
+    "/projects/delta-palette": {
+     "desktop": 2
+    },
+    "/projects/mcp-doc-server": {
+     "desktop": 2,
+     "mobile": 1
+    },
+    "/projects/ucf-spots": {
+     "desktop": 2,
+     "mobile": 1
+    }
+   }
+  }
+ },
+ "lighthouseMobile": {
+  "version": "12.8.2",
+  "throttling": "devtools: 4x CPU, 562.5 ms RTT, 1.47 Mbps",
+  "runs": 5,
+  "routes": {
+   "/": {
+    "ttfb": {
+     "median": 562.5,
+     "min": 562.5,
+     "max": 562.5,
+     "n": 5
+    },
+    "fcp": {
+     "median": 1769.61,
+     "min": 1741.903,
+     "max": 2162.194,
+     "n": 5
+    },
+    "lcp": {
+     "median": 2324.512,
+     "min": 2217.85,
+     "max": 2340.435,
+     "n": 5
+    },
+    "cls": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "tbt": {
+     "median": 0,
+     "min": 0,
+     "max": 9.81,
+     "n": 5
+    },
+    "si": {
+     "median": 1858,
+     "min": 1848,
+     "max": 2238,
+     "n": 5
+    }
+   },
+   "/about": {
+    "ttfb": {
+     "median": 562.5,
+     "min": 562.5,
+     "max": 562.5,
+     "n": 5
+    },
+    "fcp": {
+     "median": 1754.108,
+     "min": 1752.193,
+     "max": 1759.703,
+     "n": 5
+    },
+    "lcp": {
+     "median": 2324.782,
+     "min": 2318.938,
+     "max": 2342.359,
+     "n": 5
+    },
+    "cls": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "tbt": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "si": {
+     "median": 1857,
+     "min": 1853,
+     "max": 1860,
+     "n": 5
+    }
+   },
+   "/projects/sous": {
+    "ttfb": {
+     "median": 562.5,
+     "min": 562.5,
+     "max": 562.5,
+     "n": 5
+    },
+    "fcp": {
+     "median": 1760.022,
+     "min": 1757.973,
+     "max": 1784.364,
+     "n": 5
+    },
+    "lcp": {
+     "median": 1760.022,
+     "min": 1757.973,
+     "max": 1784.364,
+     "n": 5
+    },
+    "cls": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "tbt": {
+     "median": 2.036,
+     "min": 1.278,
+     "max": 4.468,
+     "n": 5
+    },
+    "si": {
+     "median": 1764,
+     "min": 1761,
+     "max": 1771,
+     "n": 5
+    }
+   },
+   "/projects/delta-palette": {
+    "ttfb": {
+     "median": 562.5,
+     "min": 562.5,
+     "max": 562.5,
+     "n": 5
+    },
+    "fcp": {
+     "median": 1760.901,
+     "min": 1758.64,
+     "max": 1858.501,
+     "n": 5
+    },
+    "lcp": {
+     "median": 2680.083,
+     "min": 2678.345,
+     "max": 2681.677,
+     "n": 5
+    },
+    "cls": {
+     "median": 0.0021,
+     "min": 0,
+     "max": 0.0394,
+     "n": 5
+    },
+    "tbt": {
+     "median": 1.944,
+     "min": 1.581,
+     "max": 2.728,
+     "n": 5
+    },
+    "si": {
+     "median": 2335,
+     "min": 2331,
+     "max": 2425,
+     "n": 5
+    }
+   },
+   "/projects/mirai-arcade": {
+    "ttfb": {
+     "median": 562.5,
+     "min": 562.5,
+     "max": 562.5,
+     "n": 5
+    },
+    "fcp": {
+     "median": 1767.679,
+     "min": 1735.612,
+     "max": 1858.215,
+     "n": 5
+    },
+    "lcp": {
+     "median": 1940.584,
+     "min": 1908.868,
+     "max": 1951.543,
+     "n": 5
+    },
+    "cls": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "tbt": {
+     "median": 2.474,
+     "min": 1.013,
+     "max": 6.545,
+     "n": 5
+    },
+    "si": {
+     "median": 2092,
+     "min": 2088,
+     "max": 2192,
+     "n": 5
+    }
+   },
+   "/projects/ucf-spots": {
+    "ttfb": {
+     "median": 562.5,
+     "min": 562.5,
+     "max": 562.5,
+     "n": 5
+    },
+    "fcp": {
+     "median": 1728.655,
+     "min": 1708.074,
+     "max": 1761.207,
+     "n": 5
+    },
+    "lcp": {
+     "median": 3109.9,
+     "min": 3106.302,
+     "max": 3111.953,
+     "n": 5
+    },
+    "cls": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "tbt": {
+     "median": 1.719,
+     "min": 1.155,
+     "max": 13.557,
+     "n": 5
+    },
+    "si": {
+     "median": 2053,
+     "min": 2044,
+     "max": 2059,
+     "n": 5
+    }
+   },
+   "/projects/mcp-doc-server": {
+    "ttfb": {
+     "median": 562.5,
+     "min": 562.5,
+     "max": 562.5,
+     "n": 5
+    },
+    "fcp": {
+     "median": 1748.891,
+     "min": 1742.183,
+     "max": 1757.58,
+     "n": 5
+    },
+    "lcp": {
+     "median": 1964.605,
+     "min": 1957.838,
+     "max": 1973.679,
+     "n": 5
+    },
+    "cls": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "tbt": {
+     "median": 5.886,
+     "min": 2.729,
+     "max": 10.759,
+     "n": 5
+    },
+    "si": {
+     "median": 1798,
+     "min": 1791,
+     "max": 1808,
+     "n": 5
+    }
+   }
+  }
+ },
+ "interactions": {
+  "cpu": "4x",
+  "results": {
+   "song play/pause": {
+    "median": 32,
+    "min": 32,
+    "max": 32,
+    "n": 5
+   },
+   "video start": {
+    "median": 32,
+    "min": 32,
+    "max": 32,
+    "n": 5
+   },
+   "navigate to about": {
+    "median": 32,
+    "min": 32,
+    "max": 32,
+    "n": 5
+   },
+   "navigate home": {
+    "median": 32,
+    "min": 32,
+    "max": 32,
+    "n": 5
+   },
+   "BatCat pointer p95 frame": {
+    "median": 16.799999999999955,
+    "min": 16.700000000000273,
+    "max": 16.800000000000182,
+    "n": 5
+   },
+   "scroll p95 frame": {
+    "median": 16.799999999999955,
+    "min": 16.700000000000273,
+    "max": 16.799999999999955,
+    "n": 5
+   }
+  }
+ }
+}
