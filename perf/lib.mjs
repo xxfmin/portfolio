@@ -41,7 +41,10 @@ function shaper({ latencyMs, bytesPerSec, fair }) {
 // next start behind an in-memory h2 + brotli front, like the production CDN.
 export async function serve(dir, port, { spinMs = 0, link } = {}) {
   const up = port + 1000;
+  // A server left over from a crash would silently serve an older build.
+  if (await new Promise((r) => http.get({ port: up }, () => r(true)).on("error", () => r(false)))) throw new Error(`port ${up} is already in use`);
   const child = spawn("node", ["node_modules/next/dist/bin/next", "start", "-p", String(up)], { cwd: dir, stdio: "ignore" });
+  process.once("exit", () => child.kill());
   const cache = new Map(), shapers = new WeakMap(); let shaping = link;
   const errors = [];
   const origin = (url, headers) => new Promise((ok, no) => {

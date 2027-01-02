@@ -9,6 +9,7 @@ Run `npm install` here, and `npm run build` in each checkout you want to compare
 | `node ab.mjs <old> <new> [--n 8] [--routes /,/about]` | Alternating cold loads, with median, range and rank-sum p for each metric |
 | `node inp.mjs <old> <new>` | Scripted interactions at 4x CPU throttling |
 | `node film.mjs <old> <new> <routes> [cable\|fiber] [cold\|warm]` | When pixels really appear on desktop, next to the metrics Chrome reports |
+| `node prefetch.mjs <dir>` | Lists posters the home page fetches. It should print none |
 | `node lh.mjs <out.json> <dir> [dir]` | Mobile Lighthouse with applied throttling |
 | `node ratio.mjs <dir>` | Fails when an image or video declares the wrong aspect ratio |
 | `node parity.mjs capture <dir> out/<name>` | Screenshots, entrance frames, hover states and interaction results |
