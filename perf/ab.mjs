@@ -3,7 +3,7 @@ import { serve, launch, SLOW_4G, median, rankSum, ROUTES } from "./lib.mjs"; imp
 const CABLE = { latencyMs: 40, bytesPerSec: 10e6 / 8 }; // Lighthouse desktop profile
 const { values: v, positionals: [A, B] } = parseArgs({ allowPositionals: true, options: { n: { type: "string", default: "8" }, routes: { type: "string" }, spin: { type: "string", default: "0" }, desktop: { type: "boolean" }, fair: { type: "boolean" }, out: { type: "string" } } });
 const routes = v.routes?.split(",") ?? ROUTES, n = +v.n, M = ["ttfb", "fcp", "lcp", "cls", "tbt", "load"], load0 = os.loadavg()[0];
-const a = await serve(A, 4100), b = await serve(B, 4200, { spinMs: +v.spin }), br = await launch(), out = {}; let errs = 0, loads = 0;
+if (n < 6) throw new Error("the rank-sum test cannot reach p < 0.01 below 6 runs per side"); const a = await serve(A, 4100), b = await serve(B, 4200, { spinMs: +v.spin }), br = await launch(), out = {}; let errs = 0, loads = 0;
 for (const r of routes) {
   const S = { a: [], b: [] };
   for (const s of [a, b]) { s.shape(); await loadOnce(br, s.origin + r, { cpu: 1, desktop: v.desktop }); s.shape({ ...(v.desktop ? CABLE : SLOW_4G), fair: v.fair }); }

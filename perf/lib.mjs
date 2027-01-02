@@ -67,7 +67,7 @@ export async function serve(dir, port, { spinMs = 0, link } = {}) {
       hit = { status: r.status, h, body }; cache.set(id, hit);
     }
     if (!shaping) { res.writeHead(hit.status, hit.h); return res.end(hit.body); }
-    const sess = req.stream.session; if (!shapers.has(sess)) shapers.set(sess, shaper(shaping)); shapers.get(sess)(req, res, hit);
+    const sess = req.stream?.session; if (!sess || res.destroyed) return; if (!shapers.has(sess)) shapers.set(sess, shaper(shaping)); shapers.get(sess)(req, res, hit);
   });
   await new Promise((r) => server.listen(port, r));
   return { origin: `https://localhost:${port}`, errors, shape: (l) => { shaping = l; }, stop: () => { server.close(); child.kill(); } };
