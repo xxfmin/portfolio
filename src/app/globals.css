@@ -59,44 +59,16 @@
   }
 }
 
-/* Entrance animation — mirrors the previous framer-motion variants exactly:
-   items 0.35s cubic-bezier(0.22,1,0.36,1) from translateY(-20px)/blur(5px),
-   0.08s stagger + 0.05s base delay (set inline per item), container fade. */
-@keyframes stagger-fade-in {
+/* Page entrance: one quick fade with no travel, since people move between
+   pages often. It has no movement, so reduced motion keeps it as is. */
+@keyframes page-fade-in {
   from {
     opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-
-@keyframes stagger-in {
-  from {
-    opacity: 0;
-    transform: translateY(-20px);
-    filter: blur(5px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-    filter: blur(0);
   }
 }
 
 .stagger-container {
-  animation: stagger-fade-in 0.3s ease both;
-}
-
-.stagger-item {
-  animation: stagger-in 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .stagger-container,
-  .stagger-item {
-    animation: none;
-  }
+  animation: page-fade-in 200ms ease-out both;
 }
 
 html {
