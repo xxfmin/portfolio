@@ -1,11 +1,9 @@
-import { preload } from "react-dom";
+import { PreloadPoster } from "@/components/ui/PreloadPoster";
 import { StaggeredContainer } from "@/components/ui/StaggeredContainer";
 import Link from "next/link";
 import { Link as LinkIcon } from "lucide-react";
 
 export default function MCPDocServer() {
-  preload("/projects/mcp-doc-server/indexing-poster.jpg", { as: "image", fetchPriority: "high" });
-
   return (
     <StaggeredContainer className="space-y-8">
       <div className="flex justify-between items-center">
@@ -70,6 +68,7 @@ export default function MCPDocServer() {
           </p>
           <div className="relative flex-1 overflow-hidden rounded space-y-2">
             <div className="relative overflow-hidden rounded-xl">
+              <PreloadPoster src="/projects/mcp-doc-server/indexing-poster.jpg" />
               <video
                 src="/projects/mcp-doc-server/indexing.mp4"
                 poster="/projects/mcp-doc-server/indexing-poster.jpg"

@@ -1,4 +1,4 @@
-import { preload } from "react-dom";
+import { PreloadPoster } from "@/components/ui/PreloadPoster";
 import { StaggeredContainer } from "@/components/ui/StaggeredContainer";
 
 import Link from "next/link";
@@ -6,8 +6,6 @@ import { Link as LinkIcon } from "lucide-react";
 import Image from "next/image";
 
 export default function MiraiArcade() {
-  preload("/projects/mirai/demo-poster.jpg", { as: "image", fetchPriority: "high" });
-
   return (
     <StaggeredContainer className="space-y-8">
       <div className="flex justify-between items-center">
@@ -51,6 +49,7 @@ export default function MiraiArcade() {
           </p>
           <div className="relative flex-1 overflow-hidden rounded space-y-2">
             <div className="relative overflow-hidden rounded-xl aspect-video">
+              <PreloadPoster src="/projects/mirai/demo-poster.jpg" />
               <video
                 src="/projects/mirai/demo.mp4"
                 poster="/projects/mirai/demo-poster.jpg"
