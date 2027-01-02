@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Manrope, Gaegu } from "next/font/google";
+import { Geist, Geist_Mono, Manrope } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { SmoothScroll } from "@/components/ui/SmoothScroll";
 import { Analytics } from "@vercel/analytics/next";
@@ -20,9 +21,10 @@ const manrope = Manrope({
   subsets: ["latin"],
 });
 
-const gaegu = Gaegu({
+// Gaegu cut down to the three glyphs in the home page heading
+const gaegu = localFont({
+  src: "./fonts/gaegu-name.woff2",
   weight: "400",
-  subsets: ["latin"],
   variable: "--font-gaegu",
   display: "swap",
 });

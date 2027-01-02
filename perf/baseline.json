@@ -1,0 +1,358 @@
+{
+ "commit": "1e465e6",
+ "date": "2027-01-01",
+ "machine": "Apple M5, 10 cores, AC power",
+ "field": {
+  "speedInsights": {
+   "available": false,
+   "reason": "Vercel API returned 402: Speed Insights Plus required. The Hobby plan also limits metric queries to 7 days."
+  },
+  "webAnalytics30d": {
+   "since": "2026-12-03",
+   "pageviews": {
+    "/": {
+     "desktop": 22,
+     "mobile": 10
+    },
+    "/about": {
+     "desktop": 8,
+     "mobile": 3
+    },
+    "/projects/sous": {
+     "desktop": 4
+    },
+    "/projects/mirai-arcade": {
+     "desktop": 3,
+     "mobile": 1
+    },
+    "/projects/delta-palette": {
+     "desktop": 2
+    },
+    "/projects/mcp-doc-server": {
+     "desktop": 2,
+     "mobile": 1
+    },
+    "/projects/ucf-spots": {
+     "desktop": 2,
+     "mobile": 1
+    }
+   }
+  }
+ },
+ "lighthouseMobile": {
+  "version": "12.8.2",
+  "throttling": "server-shaped link: 562.5 ms per request, 1.47 Mbps, HTTP priority order; 4x CPU",
+  "runs": 5,
+  "note": "Re-recorded from the 1e465e6 build, alternating with the final build, after the harness was corrected to honor HTTP priorities.",
+  "routes": {
+   "/": {
+    "ttfb": {
+     "median": 563.603,
+     "min": 562.833,
+     "max": 564.599,
+     "n": 5
+    },
+    "fcp": {
+     "median": 1541.612,
+     "min": 1538.937,
+     "max": 1543.05,
+     "n": 5
+    },
+    "lcp": {
+     "median": 1541.612,
+     "min": 1538.937,
+     "max": 1543.05,
+     "n": 5
+    },
+    "cls": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "tbt": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "si": {
+     "median": 1568,
+     "min": 1538,
+     "max": 1585,
+     "n": 5
+    }
+   },
+   "/about": {
+    "ttfb": {
+     "median": 563.4,
+     "min": 562.6,
+     "max": 563.426,
+     "n": 5
+    },
+    "fcp": {
+     "median": 1543.248,
+     "min": 1539.622,
+     "max": 1552.034,
+     "n": 5
+    },
+    "lcp": {
+     "median": 1543.248,
+     "min": 1539.622,
+     "max": 1552.034,
+     "n": 5
+    },
+    "cls": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "tbt": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "si": {
+     "median": 1541,
+     "min": 1538,
+     "max": 1548,
+     "n": 5
+    }
+   },
+   "/projects/sous": {
+    "ttfb": {
+     "median": 562.571,
+     "min": 561.722,
+     "max": 563.272,
+     "n": 5
+    },
+    "fcp": {
+     "median": 1541.932,
+     "min": 1539.223,
+     "max": 1548.767,
+     "n": 5
+    },
+    "lcp": {
+     "median": 1541.932,
+     "min": 1539.223,
+     "max": 1548.767,
+     "n": 5
+    },
+    "cls": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "tbt": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "si": {
+     "median": 1454,
+     "min": 1450,
+     "max": 1473,
+     "n": 5
+    }
+   },
+   "/projects/delta-palette": {
+    "ttfb": {
+     "median": 563.562,
+     "min": 562.521,
+     "max": 564.913,
+     "n": 5
+    },
+    "fcp": {
+     "median": 1540.959,
+     "min": 1539.6,
+     "max": 1549.133,
+     "n": 5
+    },
+    "lcp": {
+     "median": 2293.114,
+     "min": 2253.282,
+     "max": 3107.633,
+     "n": 5
+    },
+    "cls": {
+     "median": 0.0384,
+     "min": 0.0384,
+     "max": 0.0394,
+     "n": 5
+    },
+    "tbt": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "si": {
+     "median": 1876,
+     "min": 1871,
+     "max": 2369,
+     "n": 5
+    }
+   },
+   "/projects/mirai-arcade": {
+    "ttfb": {
+     "median": 563.522,
+     "min": 562.562,
+     "max": 563.629,
+     "n": 5
+    },
+    "fcp": {
+     "median": 1539.868,
+     "min": 1537.637,
+     "max": 1554.208,
+     "n": 5
+    },
+    "lcp": {
+     "median": 1883.247,
+     "min": 1870.898,
+     "max": 3135.686,
+     "n": 5
+    },
+    "cls": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "tbt": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "si": {
+     "median": 1719,
+     "min": 1717,
+     "max": 1867,
+     "n": 5
+    }
+   },
+   "/projects/ucf-spots": {
+    "ttfb": {
+     "median": 562.71,
+     "min": 562.424,
+     "max": 564.393,
+     "n": 5
+    },
+    "fcp": {
+     "median": 1539.599,
+     "min": 1536.81,
+     "max": 1549.861,
+     "n": 5
+    },
+    "lcp": {
+     "median": 2252.419,
+     "min": 2239.386,
+     "max": 2800.309,
+     "n": 5
+    },
+    "cls": {
+     "median": 0.0164,
+     "min": 0.0164,
+     "max": 0.0164,
+     "n": 5
+    },
+    "tbt": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "si": {
+     "median": 1624,
+     "min": 1617,
+     "max": 1765,
+     "n": 5
+    }
+   },
+   "/projects/mcp-doc-server": {
+    "ttfb": {
+     "median": 562.885,
+     "min": 561.677,
+     "max": 563.503,
+     "n": 5
+    },
+    "fcp": {
+     "median": 1544.637,
+     "min": 1540.951,
+     "max": 1552.49,
+     "n": 5
+    },
+    "lcp": {
+     "median": 1940.448,
+     "min": 1540.951,
+     "max": 1977.471,
+     "n": 5
+    },
+    "cls": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "tbt": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 5
+    },
+    "si": {
+     "median": 1520,
+     "min": 1472,
+     "max": 1535,
+     "n": 5
+    }
+   }
+  }
+ },
+ "interactions": {
+  "cpu": "4x",
+  "runs": 5,
+  "results": {
+   "song play/pause": {
+    "median": 32,
+    "min": 32,
+    "max": 32,
+    "n": 5
+   },
+   "video start": {
+    "median": 32,
+    "min": 32,
+    "max": 32,
+    "n": 5
+   },
+   "navigate to about": {
+    "median": 32,
+    "min": 32,
+    "max": 32,
+    "n": 5
+   },
+   "navigate home": {
+    "median": 32,
+    "min": 32,
+    "max": 32,
+    "n": 5
+   },
+   "BatCat pointer p95 frame": {
+    "median": 16.799999999999727,
+    "min": 16.700000000000273,
+    "max": 16.799999999999955,
+    "n": 5
+   },
+   "scroll p95 frame": {
+    "median": 16.799999999999727,
+    "min": 16.700000000000273,
+    "max": 16.799999999999955,
+    "n": 5
+   }
+  }
+ }
+}

@@ -1,0 +1,11 @@
+id	hypothesis	change	before	after	delta	parity	verdict	note
+H1	Wrong or missing aspect ratios shift text when media loads	True width and height on images and videos	CLS 0.0389 delta, 0.0164 ucf	0, 0	-0.0389, -0.0164	184/184	kept 30623ff	First version mis-sized four EXIF-rotated photos. ratio.mjs caught it
+H2	89 Gaegu font-face rules are 59% of the blocking CSS	Three-glyph local subset	FCP 1548 home, LCP 2928 delta	1480, 2784	-68, -144 ms	184/184	kept 78b5de9	Raises CLS 0 to 0.012 on mcp-doc-server only when delivery is interleaved
+H3	The stylesheet request blocks first paint	experimental.inlineCss	FCP 1474 home, 1466 ucf	1280, 1276	-194, -190 ms	184/184	reverted	Text paints before Geist arrives: CLS 0 to 0.012 on two routes. Committed too early from two routes, then dropped
+H4	Hero images are lazy, so the browser finds them after layout	Preload, or eager with high priority	LCP 2676 ucf, 2786 delta	1898, 1716	-778, -1070 ms	184/184	kept 4cb066e	Both forms equal on ucf. Chose eager: no extra tag. delta figure is the preload form; final numbers in results.json
+H5	Lenis competes with the LCP image	Dynamic import when idle	LCP 2676 ucf	2652	-24 ms	184/184	reverted	Under the 30 ms floor
+H6	Offscreen posters use bandwidth	Native lazy loading on later videos	LCP 1480 sous	1472	-8 ms	interactions hang	reverted	play() on an offscreen lazy video never resolves
+H7	Manrope preload carries unused glyphs	ASCII subset, fixed and variable weight	LCP 2676 ucf	2624	-52 ms, p=0.054	fails 20 and 15 shots	reverted	
+H8	The poster is the LCP but loads behind scripts	Preload at high priority	LCP 2628 mcp, 2786 mirai	1746, 1748	-882, -1038 ms	184/184	kept 8517d2a, reworked 2b7c15a	mirai p=0.066 at n=12: old page is bimodal, slow mode gone in all 18 new loads. First version made home download both posters. Found in review
+H9	Manrope is preloaded on routes that never use it	Declare it on the home page only	LCP 1868 ucf	1732	-136 ms	184/184	needs approval	Flashes a fallback on About me after navigating home. Measured on top of inlineCss
+H10	A better-sized fallback removes the H3 shift	Sweep size-adjust 100 to 106.5	17 of 49 pages re-wrap at 104.76	14 at best	n/a	n/a	rejected	Default is already near the best

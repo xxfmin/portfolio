@@ -22,7 +22,7 @@ export default function Projects() {
                     src={project.titleIcon}
                     alt={project.title}
                     width={80}
-                    height={40}
+                    height={42}
                     className="relative top-1.75 inline-block h-6 w-auto align-baseline invert pr-0.5"
                   />
                   {project.titleSuffix}

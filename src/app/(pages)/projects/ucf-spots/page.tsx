@@ -67,9 +67,11 @@ export default function UCFSpots() {
             <div className="relative overflow-hidden rounded-xl">
               <Image
                 src="/projects/ucf-spots/home.webp"
+                loading="eager"
+                fetchPriority="high"
                 alt="ucfSpots"
                 width={800}
-                height={600}
+                height={450}
                 className="w-full h-auto block"
               />
             </div>

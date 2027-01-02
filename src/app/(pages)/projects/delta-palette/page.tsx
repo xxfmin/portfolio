@@ -60,9 +60,11 @@ export default function DeltaPalette() {
             <div className="relative overflow-hidden rounded-xl">
               <Image
                 src="/projects/delta-palette/deltapalette-home.webp"
+                loading="eager"
+                fetchPriority="high"
                 alt="Delta Palette"
                 width={800}
-                height={600}
+                height={390}
                 className="w-full h-auto block"
               />
             </div>
@@ -93,7 +95,7 @@ export default function DeltaPalette() {
                   src="/projects/delta-palette/map-normal.png"
                   alt="How I see it"
                   width={800}
-                  height={600}
+                  height={1039}
                   className="w-full h-auto block"
                 />
               </div>
@@ -105,7 +107,7 @@ export default function DeltaPalette() {
                   src="/projects/delta-palette/map-cvd.jpg"
                   alt="How she sees it"
                   width={800}
-                  height={600}
+                  height={1039}
                   className="w-full h-auto block"
                 />
               </div>
@@ -204,7 +206,7 @@ export default function DeltaPalette() {
                   src="/projects/delta-palette/map-normal2.webp"
                   alt="How I see it"
                   width={800}
-                  height={600}
+                  height={1039}
                   className="w-full h-auto block"
                 />
               </div>
@@ -216,7 +218,7 @@ export default function DeltaPalette() {
                   src="/projects/delta-palette/map-cvd2.webp"
                   alt="How she sees it"
                   width={800}
-                  height={600}
+                  height={1039}
                   className="w-full h-auto block"
                 />
               </div>
@@ -237,6 +239,8 @@ export default function DeltaPalette() {
               <video
                 src="/projects/delta-palette/demo.mp4"
                 poster="/projects/delta-palette/demo-poster.jpg"
+                width={1280}
+                height={720}
                 controls
                 playsInline
                 preload="none"
