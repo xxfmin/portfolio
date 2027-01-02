@@ -8,18 +8,11 @@ export function StaggeredContainer({
   children: React.ReactNode;
   className?: string;
 }) {
-  const childrenArray = Children.toArray(children);
-
+  // The wrappers keep inline children, such as a bare link, in the block spacing
   return (
     <div className={cn("stagger-container", className)}>
-      {childrenArray.map((child, index) => (
-        <div
-          key={index}
-          className="stagger-item"
-          style={{ animationDelay: `${0.05 + index * 0.08}s` }}
-        >
-          {child}
-        </div>
+      {Children.toArray(children).map((child, index) => (
+        <div key={index}>{child}</div>
       ))}
     </div>
   );
